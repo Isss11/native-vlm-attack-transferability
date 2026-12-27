@@ -1,5 +1,6 @@
 # cs-858-project - BreakNativeVLMs Library
-This is Dominik, Chengzong and Isaiah's CS 858 repository at the University of Waterloo, where we break native VLMs.
+
+This is a systematic analysis of attack transferability between adapter-based and native VLMs (vision language models). This project was developed by Dominik Luszczynski, Chengzong Zhao and Isaiah Sinclair) as part of our project for CS 858 at the University of Waterloo.
 
 ## Setup
 
